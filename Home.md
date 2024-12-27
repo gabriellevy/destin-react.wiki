@@ -1,4 +1,9 @@
 A FAIRE: 
-* dans le menu de création de perso : succession de dropbox permettant de sélectionner le pays, région, province, duché, ville etc de départ du perso. L'un à côté de l'autre et dépendant les uns des autres -> chacune de ces cars devrait peut-être exister individuellement dans le perso pour simplifier les comparaisons et conditions
+* afficher l'âge en année à la saisie du début, en déduire ensuite la date de naissance en jours, puis en déduire sir le perso peut avoir une carrière ou est trop jeune (15 ans ?)
+* faire que la partie "vie" défile auto à la dernière journée de vie, mais reste dans une fenêtre scrollable à droite avec les caracs du perso toujours visibles à gauche
+* saisie de la vitesse d'exécution à la génération du perso (1 jour, 1D6, 1D10, 1D20, 1D50, 1D100, 1D500)
+## Événements historiques / obligatoires
+=> il faut quand on dépasse leur date ils interrompent le temps et s'exécutent tout de même => scanner une liste d'événements obligatoires quand on passe d'une date à une autre ??
+Exemple : prise d'Ubersreik par l'empereur cf guide Ubersreik début
 
 [Les événements](Les_événements)
