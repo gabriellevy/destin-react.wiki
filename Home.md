@@ -3,6 +3,8 @@ A FAIRE:
 * faire que la partie "vie" défile auto à la dernière journée de vie, mais reste dans une fenêtre scrollable à droite avec les caracs du perso toujours visibles à gauche
 * saisie de la vitesse d'exécution à la génération du perso (1 jour, 1D6, 1D10, 1D20, 1D50, 1D100, 1D500)
 * transformer Perso en un contexte général et virer les props de Histoire.
+* stocker les ids des événements déjà arrivés et les refuser ensuite
+* ajouter les générateurs de noms du générateur de PNJ
 
 ## Événements historiques / obligatoires
 => il faut quand on dépasse leur date ils interrompent le temps et s'exécutent tout de même => scanner une liste d'événements obligatoires quand on passe d'une date à une autre ??
