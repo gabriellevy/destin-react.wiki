@@ -6,6 +6,11 @@ A FAIRE:
 * stocker les ids des événements déjà arrivés et les refuser ensuite
 * ajouter les générateurs de noms du générateur de PNJ
 
+## création de perso à améliorer
+* sélection de race qui modife les caracs (et talents?)
+* carac éditables ??
+
+
 ## Événements historiques / obligatoires
 => il faut quand on dépasse leur date ils interrompent le temps et s'exécutent tout de même => scanner une liste d'événements obligatoires quand on passe d'une date à une autre ??
 Exemple : prise d'Ubersreik par l'empereur cf guide Ubersreik début
