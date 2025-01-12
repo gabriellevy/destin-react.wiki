@@ -1,3 +1,6 @@
+BOGUES : 
+* le métier ne s'affiche plus (à cause de mon truc de guilde peut-être)
+
 A FAIRE: 
 * afficher le tout sur github pages
 * afficher l'âge en année à la saisie du début, en déduire ensuite la date de naissance en jours, puis en déduire sir le perso peut avoir une carrière ou est trop jeune (15 ans ?)
