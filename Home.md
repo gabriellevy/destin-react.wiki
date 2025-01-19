@@ -1,4 +1,6 @@
 BOGUES : 
+* 2 évts sont lancés au démarrage quasi simultanément
+* le déourelemtn du temps marche mal surtout avec els evtsProgrammes. Cf voyage dans les evts_carnaval
 * le métier ne s'affiche plus (à cause de mon truc de guilde peut-être)
 
 A FAIRE: 
