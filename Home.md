@@ -1,5 +1,4 @@
 BOGUES : 
-* les caracs et nombres d'essais semblent se mettre à jour mais ne sont pas changés dans l'interface
 * le déourelemtn du temps marche mal surtout avec els evtsProgrammes. Cf voyage dans les evts_carnaval
 * le métier ne s'affiche plus (à cause de mon truc de guilde peut-être)
 
