@@ -45,12 +45,11 @@ Vorgeheim 11: The Heroes battle Etelka Herzen and Ernst Heidlemann at Dagmar von
 
 Vorgeheim 20: The Heroes storm Schloß Wittgenstein with the help of rebel bandits led by Sigrid. The castle is undermined by Skaven and collapses. Randle is buried in the rubble and presumed dead. The spirit of Magritte von Wittgenstein possesses Sigrid.
 
-III. Pouvoir derrière le trône
+# III. Pouvoir derrière le trône
 ## Les raisins de la colère
 Ernteezeit 4: Investigation des attaques mystérieuses des crânes volants au village de Pritzstock.
 
-## Power Behind the Throne
-
+## Middenheim
 Erntezeit 11: Les héros arrivent à Middenheim.
 
 Erntezeit 12: Wellentag: Le carnaval de Middenheim commence. Les héros investiguent la main pourpre et la disparition de Nastassia.
