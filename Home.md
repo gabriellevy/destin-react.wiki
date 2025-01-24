@@ -16,7 +16,6 @@ A FAIRE:
 
 
 ## Événements historiques / obligatoires
-=> il faut quand on dépasse leur date ils interrompent le temps et s'exécutent tout de même => scanner une liste d'événements obligatoires quand on passe d'une date à une autre ??
-Exemple : prise d'Ubersreik par l'empereur cf guide Ubersreik début
+
 
 [Les événements](Les_événements)
