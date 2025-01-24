@@ -1,9 +1,8 @@
 # Ligne de temps de la campagne de l'ennemi intérieure
 
-I. L'ennemi intérieur
-## Mistaken Identity
-
-Jahrdrung 26: (2/26/2512) the events of The Enemy Within begin at the Coach and Horses inn between Delberz and Altdorf.
+## I. L'ennemi intérieur
+### Erreur sur la personne
+Jahrdrung 26: 2512 the events of The Enemy Within begin at the Coach and Horses inn between Delberz and Altdorf.
 
 Jahrdrung 27: Kastor Lieberung is killed by mutant brigands and discovered by the Heroes. He is discovered to be Randle's double. The Heroes travel with Ernst Heidlemann.
 
