@@ -59,7 +59,7 @@ Erntezeit 12: Wellentag: Le carnaval de Middenheim commence. Les héros investig
 
 Erntezeit 15: Backertag: Maria Belladona de Cagliostro bat Dieter Schmiedehammer en duel et devient championne du Graf.
 
-Erntezeit 19: Festag: Dernière nuit du Carnival. Le Graf Boris est presque assassiné, but the Heroes rescue him. Wasmeier is unmasked as a traitor and killed while fleeing the city, after collapsing one of the city's viaducts.
+**19 Erntezeit 2512, Festag** : Dernière nuit du Carnaval. Le Graf Boris est presque assassiné, mais els héros le sauvent. Wasmeier est démasqué comme traître et Magister de la main pourpre.
 
 Erntezeit 21: Les héros sont menés devant le Graf Boris.
 
