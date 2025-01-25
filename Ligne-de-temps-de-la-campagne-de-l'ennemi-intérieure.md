@@ -24,7 +24,7 @@ Pflugzeit 4: Vanye ends his squireship to [Cassandra](http://legacywfrp.pbworks.
 
 ## II. Mort sur le reik
 
-5 Pflugzeit 2512 : Édit de l'empereur interdisant la persécution des mutants
+**5 Pflugzeit 2512** : Édit de l'empereur interdisant la persécution des mutants
 
 (interim: the Heroes travel the rivers of the Reikland, trading, gathering information, evading cultists and skirmishing with Bertolt Brecht's witch-hunters.)
 
