@@ -105,10 +105,12 @@ The Hammer Found
 (Back in the hidden valley, the Heroes borrow pegasi from the elves and fly northward almost to Wolfenburg and then loose the beasts to fly home. They march right into the focal point of the horrors of civil war.)
 
  
-Civil War and the Hammer Restored
+## Guerre civile et retour du marteau
 
 Erntezeit 3: (8/3/2513) The Battle of Wolfenburg. Siegfried Prunkvoll is shot dead. The Heroes save Bertolt Brecht and he grudgingly makes peace with them. The Heroes follow the Hammer’s guidance, fighting their way to Graf Heinrich. Heinrich receives Ghal-Maraz and a divine manifestation brings the battle to a halt. Heinrich is promptly elected Emperor.
 
 Erntezeit 12: The Heroes return to Altdorf, meet with Grand Theogonist Yorri and cultists attempt to assassinate the Heroes in their lodgings.
 
-Erntezeit 13: The Electors and their armies return to Altdorf and preparations are made for a swift coronation. The Heroes ceremonially bear the Hammer into the Volkshalle. There, Ghal-Maraz reacts to Sheerargetru’s presence and Uhlrik smashes the Grand Theogonist’s face with the Hammer, which then flies to the hands of Heinrich. Sheerargetru slays Kaslain and feeds on his magical energies, then bursts from within Yorri’s body and attacks, backed by numerous cultists among the “Sigmarite priests”. Heinrich and the Heroes, themselves backed by the Knights Panther, banish the Daemon and slay the cultists. Ghal-Maraz vanishes as it drives the noncorporeal Sheerargetru back to the Warp. After the battle site has been cleared and the wounded tended to, Countess Emmanuelle crowns Heinrich, with the Heroes acting as his honor guard.)
+13 Erntezeit 2513: The Electors and their armies return to Altdorf and preparations are made for a swift coronation. The Heroes ceremonially bear the Hammer into the Volkshalle. There, Ghal-Maraz reacts to Sheerargetru’s presence and Uhlrik smashes the Grand Theogonist’s face with the Hammer, which then flies to the hands of Heinrich. Sheerargetru slays Kaslain and feeds on his magical energies, then bursts from within Yorri’s body and attacks, backed by numerous cultists among the “Sigmarite priests”. Heinrich and the Heroes, themselves backed by the Knights Panther, banish the Daemon and slay the cultists. Ghal-Maraz vanishes as it drives the noncorporeal Sheerargetru back to the Warp. After the battle site has been cleared and the wounded tended to, Countess Emmanuelle crowns Heinrich, with the Heroes acting as his honor guard.)
+
+**14 Erntezeit 2513**: fin de la campagne
