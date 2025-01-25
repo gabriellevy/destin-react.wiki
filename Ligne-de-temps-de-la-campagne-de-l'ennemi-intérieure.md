@@ -1,6 +1,6 @@
 # Ligne de temps de la campagne de l'ennemi intérieure
 
-5 Jahrdrung 2511 : 'début' de la campagne un an avant le vrai début pour donner au perso du joueur un peu de temps pour vivre et "se préparer". Le "vrai" début est la date suivante
+**5 Jahrdrung 2511** : 'début' de la campagne un an avant le vrai début pour donner au perso du joueur un peu de temps pour vivre et "se préparer". Le "vrai" début est la date suivante
 
 ## I. L'ennemi intérieur
 ### Erreur sur la personne
