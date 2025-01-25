@@ -67,11 +67,9 @@ Erntezeit 21: Les héros sont menés devant le Graf Boris.
 IV. Le rat cornu
 
 
-V. L'empire en flammes
+# V. L'empire en flammes
 
-Sommerzeit 10: (5/10/2513) At Graf Boris' behest, The Heroes depart Middenheim to escort Anastasia Schelepin to Talabheim.
-
-Sommerzeit 20: In Talabheim, they deliver the noblewoman to her fiance. The next day, they receive a summons from Law Lord Ehrlich to attend Graf Boris in Altdorf. Rumors and portents have been swirling for some time now, and Big Things are clearly afoot. The Heroes still remain wary of the Emperor's edict outlawing the out-of-hand slaying of mutants.
+**20 Sommerzeit 2513** :Le Graf Boris arrive à Altdorf pour rencontrer l'empereur.
 
 Sommerzeit 31: Emperor Karl-Franz delivers a rambling speech at the Volkshalle, plainly revealing his madness. He is assassinated during his address and the assassin immediately commits suicide. A melee nearly breaks out between Electoral factions. The Heroes arrive in Altdorf, delayed by problems on the river and too late for the meeting.
 
