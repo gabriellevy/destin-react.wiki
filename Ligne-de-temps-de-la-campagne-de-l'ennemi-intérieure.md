@@ -22,9 +22,9 @@ Pflugzeit 2: (3/2/2512) The Schaffenfest ends. Gaynor is sighted in Bögenhafen,
 
 Pflugzeit 4: Vanye ends his squireship to [Cassandra](http://legacywfrp.pbworks.com/Cassandra). Now on the run from the local authorities, the Heroes depart Bögenhafen.
 
-II. Mort sur le reik
+## II. Mort sur le reik
 
-Pflugzeit 5: (3/5/2512) Purple Hand cultists contact the Heroes again in Weissbruck, instigating a long period of cult pursuit and harassment.
+5 Pflugzeit 2512 : Édit de l'empereur interdisant la persécution des mutants
 
 (interim: the Heroes travel the rivers of the Reikland, trading, gathering information, evading cultists and skirmishing with Bertolt Brecht's witch-hunters.)
 
