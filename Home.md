@@ -1,5 +1,4 @@
 BOGUES : 
-* le métier ne s'affiche plus (à cause de mon truc de guilde peut-être)
 
 A FAIRE: 
 * afficher le tout sur github pages
