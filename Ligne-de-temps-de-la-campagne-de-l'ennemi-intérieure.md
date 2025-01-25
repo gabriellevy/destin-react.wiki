@@ -4,7 +4,7 @@
 ### Erreur sur la personne
 Jahrdrung 26: 2512 the events of The Enemy Within begin at the Coach and Horses inn between Delberz and Altdorf.
 
-Jahrdrung 27: Kastor Lieberung is killed by mutant brigands and discovered by the Heroes. He is discovered to be Randle's double. The Heroes travel with Ernst Heidlemann.
+27 Jahrdrung : Kastor Lieberung est tué par des brigands mutants et découvert par les héros.
 
 Jahrdrung 29: The Heroes depart Altdorf, (having failed to find any sign of Gaynor’s presence and now following the Kastor Lieberung lead) with Adolphus Kuftsos on their trail.
 
@@ -15,6 +15,8 @@ Jahrdrung 30: Adolphus Kuftsos and his henchmen ambush the Heroes. He is killed 
 Mitterfrühl Day: The Schaffenfest begins in Bögenhafen. The Heroes uncover clues to the schemes of Johannes Teugen and begin to investigate.
 
 Pflugzeit 2: (3/2/2512) The Schaffenfest ends. Gaynor is sighted in Bögenhafen, delivering a sacrificial victim to Teugen. Gideon murders Councilor Magirius and Nickolai dies in battle against the Daemon. Teugen’s ritual is disrupted. He and Gideon are dragged to Hell.
+
+3 Pflugzeit 2512 : Herbert von Tasseninck prince d'Ostland est tué dans une expédition. Ostland accuse le Talabecland de sa mort.
 
 Pflugzeit 4: Vanye ends his squireship to [Cassandra](http://legacywfrp.pbworks.com/Cassandra). Now on the run from the local authorities, the Heroes depart Bögenhafen.
 
