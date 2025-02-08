@@ -3,7 +3,6 @@ BOGUES :
 A FAIRE: 
 * afficher le tout sur github pages
 * transformer les evts programmés en vrais evts avec une image associable (et une condition etc)
-* faire que la partie "vie" défile auto à la dernière journée de vie, mais reste dans une fenêtre scrollable à droite avec les caracs du perso toujours visibles à gauche
 * saisie de la vitesse d'exécution à la génération du perso (1 jour, 1D6, 1D10, 1D20, 1D50, 1D100, 1D500)
 * stocker les ids des événements déjà arrivés et les refuser ensuite
 * ajouter les générateurs de noms du générateur de PNJ
