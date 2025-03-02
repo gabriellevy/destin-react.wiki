@@ -5,7 +5,6 @@ A FAIRE:
 * transformer les evts programmés en vrais evts avec une image associable (et une condition etc)
 * saisie de la vitesse d'exécution à la génération du perso (1 jour, 1D6, 1D10, 1D20, 1D50, 1D100, 1D500)
 * stocker les ids des événements déjà arrivés et les refuser ensuite
-* ajouter les générateurs de noms du générateur de PNJ
 
 ## création de perso à améliorer
 * sélection de race qui modife les caracs (et talents?)
